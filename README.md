@@ -1,2 +1,2 @@
-# minecraft-afk-bot
+# BizFlow
 Minecraft AFK Bot using server 24/7 online 
